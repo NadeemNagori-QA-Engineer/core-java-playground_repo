@@ -294,3 +294,69 @@ For every topic:
 7. Revise completed topics.
 
 **Learning Order:** Java Fundamentals → Core Java → OOP → Advanced Java → DSA Basics → Practical Projects → Kotlin → Android Development.
+
+
+
+🚀 6 MONTHS PLACEMENT PREPARATION ROADMAP 💻 Goal: Placement / IT Job 👨‍💻 Starting Level: Complete Beginner 🔥 Recommended Language: JAVA
+━━━━━━━━━━━━━━━━━━
+📅 MONTH 1 – JAVA BASICS
+
+1. Introduction to Programming
+2. Variables & Data Types
+3. Input / Output
+4. If-Else & Switch
+5. Loops
+6. Patterns
+7. Arrays & Strings
+
+📅 MONTH 2 – CORE JAVA + OOPS
+
+1. Classes & Objects
+2. Inheritance
+3. Polymorphism
+4. Encapsulation
+5. Abstraction
+6. Exception Handling
+7. Collections Basics
+
+📅 MONTH 3 – DSA BASICS
+
+1. Arrays & Strings
+2. Searching & Sorting
+3. Recursion
+4. Linked Lists
+5. Stack & Queue
+6. HashMap & HashSet
+
+📅 MONTH 4 – ADVANCED DSA
+
+1. Binary Search
+2. Trees & BST
+3. Heaps
+4. Greedy Algorithms
+5. Basic Dynamic Programming
+6. Regular Coding Practice
+
+📅 MONTH 5 – DEVELOPMENT + PROJECTS
+
+1. SQL & DBMS
+2. HTML & CSS
+3. JavaScript Basics
+4. Spring Boot Basics
+5. Build 1–2 Projects
+6. Git & GitHub
+
+📅 MONTH 6 – PLACEMENT PREPARATION
+
+1. Aptitude & Reasoning
+2. Technical Interview Questions
+3. DSA Revision
+4. Resume Preparation
+5. Mock Interviews
+6. HR Interview Preparation
+
+━━━━━━━━━━━━━━━━━━
+⏰ DAILY STUDY TIMETABLE
+
+📌 1 Hour – Java Learning 📌 45 Minutes – DSA & Coding Practice 📌 30 Minutes – Aptitude 📌 15 Minutes – Revision
+━━━━━━━━━━━━━━━━━━
