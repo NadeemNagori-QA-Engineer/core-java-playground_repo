@@ -1,0 +1,201 @@
+# Conditional Statements – Java Notes
+
+## 1. Introduction
+Conditional statements are used to execute different blocks of code based on conditions.
+
+A condition always returns either `true` or `false`.
+
+## 2. if Statement
+Executes a block of code only when the condition is true.
+
+**Syntax:**
+```java
+if (condition) {
+    // code
+}
+```
+
+**Example:**
+```java
+int age = 20;
+
+if (age >= 18) {
+    System.out.println("Eligible to vote");
+}
+```
+
+**Output:**
+```text
+Eligible to vote
+```
+
+## 3. if-else Statement
+Executes one block if the condition is true, otherwise executes the else block.
+
+**Syntax:**
+```java
+if (condition) {
+    // true block
+} else {
+    // false block
+}
+```
+
+**Example:**
+```java
+int number = 7;
+
+if (number % 2 == 0) {
+    System.out.println("Even");
+} else {
+    System.out.println("Odd");
+}
+```
+
+**Output:** `Odd`
+
+## 4. else-if Ladder
+Used when we need to check multiple conditions.
+
+**Example:**
+```java
+int marks = 75;
+
+if (marks >= 90) {
+    System.out.println("Grade A");
+} else if (marks >= 70) {
+    System.out.println("Grade B");
+} else if (marks >= 50) {
+    System.out.println("Grade C");
+} else {
+    System.out.println("Fail");
+}
+```
+
+**Output:** `Grade B`
+
+**Important:** Conditions are checked from top to bottom. The first true condition's block executes, and the remaining conditions are skipped.
+
+## 5. Nested if
+An if statement inside another if statement is called nested if.
+
+**Example:**
+```java
+int age = 22;
+boolean hasLicense = true;
+
+if (age >= 18) {
+    if (hasLicense) {
+        System.out.println("Can drive");
+    }
+}
+```
+
+**Output:** `Can drive`
+
+## 6. switch Statement
+Used to execute a matching case based on a given value.
+
+**Syntax:**
+```java
+switch (expression) {
+    case value1:
+        // code
+        break;
+
+    case value2:
+        // code
+        break;
+
+    default:
+        // code
+}
+```
+
+**Example:**
+```java
+int day = 2;
+
+switch (day) {
+    case 1:
+        System.out.println("Monday");
+        break;
+
+    case 2:
+        System.out.println("Tuesday");
+        break;
+
+    default:
+        System.out.println("Invalid day");
+}
+```
+
+**Output:** `Tuesday`
+
+**Important:**
+- `break` stops execution from continuing into the next case.
+- `default` executes when no case matches.
+- Without `break`, execution may continue into subsequent cases (fall-through).
+- Traditional switch supports types such as `byte`, `short`, `char`, `int`, `String` and enums.
+
+## 7. Ternary Operator
+A short way to write a simple if-else condition.
+
+**Syntax:**
+```java
+condition ? value1 : value2;
+```
+
+**Example:**
+```java
+int age = 20;
+
+String result = (age >= 18) ? "Adult" : "Minor";
+
+System.out.println(result);
+```
+
+**Output:** `Adult`
+
+- If condition is true → `value1`
+- If condition is false → `value2`
+
+## 8. Difference Between Conditional Statements
+
+| Statement | Use |
+|---|---|
+| if | One condition |
+| if-else | Two possible paths |
+| else-if | Multiple conditions |
+| Nested if | Condition inside another condition |
+| switch | Match one value against multiple cases |
+| Ternary | Short if-else expression |
+
+## 9. Practice Problems
+
+Try solving these programs without looking at the solutions:
+
+1. Check whether a number is positive, negative or zero.
+2. Check whether a number is even or odd.
+3. Find the largest of two numbers.
+4. Find the largest of three numbers.
+5. Check whether a person is eligible to vote.
+6. Calculate grades based on marks.
+7. Check whether a year is a leap year.
+8. Create a simple calculator using switch.
+9. Print the day name using switch.
+10. Find even or odd using the ternary operator.
+
+---
+
+## Quick Revision Questions
+
+1. What happens if an if condition is false?
+2. What is the difference between if-else and else-if?
+3. What is nested if?
+4. What is the use of break in switch?
+5. What happens when default is executed?
+6. What is the ternary operator?
+7. Does Java check all else-if conditions after finding a true condition?
+
+**Learning Rule:** Understand each statement, write one program, perform a dry run and then solve practice problems independently.
